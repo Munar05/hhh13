@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="State Diagram - Vending Machine">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Initial node -->
+        <mxCell id="initial" value="" style="ellipse;fillColor=#000000" vertex="1" parent="1">
+          <mxGeometry x="40" y="80" width="16" height="16" as="geometry"/>
+        </mxCell>
+
+        <!-- States -->
+        <mxCell id="state_idle" value="Idle\n(ожидание)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc" vertex="1" parent="1">
+          <mxGeometry x="120" y="60" width="160" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="state_wait" value="WaitingForMoney\n(ожидание денег)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc" vertex="1" parent="1">
+          <mxGeometry x="320" y="60" width="180" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="state_received" value="MoneyReceived\n(деньги получены)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4" vertex="1" parent="1">
+          <mxGeometry x="540" y="60" width="180" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="state_dispensed" value="TicketDispensed\n(билет выдан)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cfe2f3" vertex="1" parent="1">
+          <mxGeometry x="760" y="60" width="180" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="state_canceled" value="TransactionCanceled\n(транзакция отменена)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc" vertex="1" parent="1">
+          <mxGeometry x="540" y="160" width="220" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- Transitions -->
+        <mxCell id="t_initial_idle" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;" edge="1" source="initial" target="state_idle" parent="1"/>
+        <mxCell id="t_select_wait" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;" edge="1" source="state_idle" target="state_wait" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="40" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="t_insert_received" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;" edge="1" source="state_wait" target="state_received" parent="1"/>
+        <mxCell id="t_dispense" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;" edge="1" source="state_received" target="state_dispensed" parent="1"/>
+        <mxCell id="t_finish_idle" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;" edge="1" source="state_dispensed" target="state_idle" parent="1"/>
+
+        <!-- Cancel transitions -->
+        <mxCell id="t_cancel_from_wait" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;strokeColor=#FF0000;" edge="1" source="state_wait" target="state_canceled" parent="1"/>
+        <mxCell id="t_cancel_from_received" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;strokeColor=#FF0000;" edge="1" source="state_received" target="state_canceled" parent="1"/>
+        <mxCell id="t_reset_from_canceled" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;" edge="1" source="state_canceled" target="state_idle" parent="1"/>
+
+        <!-- Guards/labels (informational) -->
+        <mxCell id="label_select" value="[select ticket]" style="text;html=1;align=center" vertex="1" parent="t_select_wait">
+          <mxGeometry x="0" y="0" width="80" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="label_insert" value="[insert required amount]" style="text;html=1;align=center" vertex="1" parent="t_insert_received">
+          <mxGeometry x="0" y="0" width="110" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="label_dispense" value="[dispense ticket]" style="text;html=1;align=center" vertex="1" parent="t_dispense">
+          <mxGeometry x="0" y="0" width="80" height="20" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

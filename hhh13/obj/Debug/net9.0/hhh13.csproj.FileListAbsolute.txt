@@ -1,0 +1,14 @@
+C:\Users\Munar\RiderProjects\hhh13\hhh13\bin\Debug\net9.0\hhh13.exe
+C:\Users\Munar\RiderProjects\hhh13\hhh13\bin\Debug\net9.0\hhh13.deps.json
+C:\Users\Munar\RiderProjects\hhh13\hhh13\bin\Debug\net9.0\hhh13.runtimeconfig.json
+C:\Users\Munar\RiderProjects\hhh13\hhh13\bin\Debug\net9.0\hhh13.dll
+C:\Users\Munar\RiderProjects\hhh13\hhh13\bin\Debug\net9.0\hhh13.pdb
+C:\Users\Munar\RiderProjects\hhh13\hhh13\obj\Debug\net9.0\hhh13.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Munar\RiderProjects\hhh13\hhh13\obj\Debug\net9.0\hhh13.AssemblyInfoInputs.cache
+C:\Users\Munar\RiderProjects\hhh13\hhh13\obj\Debug\net9.0\hhh13.AssemblyInfo.cs
+C:\Users\Munar\RiderProjects\hhh13\hhh13\obj\Debug\net9.0\hhh13.csproj.CoreCompileInputs.cache
+C:\Users\Munar\RiderProjects\hhh13\hhh13\obj\Debug\net9.0\hhh13.dll
+C:\Users\Munar\RiderProjects\hhh13\hhh13\obj\Debug\net9.0\refint\hhh13.dll
+C:\Users\Munar\RiderProjects\hhh13\hhh13\obj\Debug\net9.0\hhh13.pdb
+C:\Users\Munar\RiderProjects\hhh13\hhh13\obj\Debug\net9.0\hhh13.genruntimeconfig.cache
+C:\Users\Munar\RiderProjects\hhh13\hhh13\obj\Debug\net9.0\ref\hhh13.dll

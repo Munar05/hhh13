@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Use Case - Library Network">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Actors -->
+        <mxCell id="actor_reader" value="Читатель" style="shape=actor;verticalLabelPosition=bottom;verticalAlign=top;fontSize=12" vertex="1" parent="1">
+          <mxGeometry x="40" y="80" width="40" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="actor_librarian" value="Библиотекарь" style="shape=actor;verticalLabelPosition=bottom;verticalAlign=top;fontSize=12" vertex="1" parent="1">
+          <mxGeometry x="40" y="220" width="40" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="actor_admin" value="Администратор" style="shape=actor;verticalLabelPosition=bottom;verticalAlign=top;fontSize=12" vertex="1" parent="1">
+          <mxGeometry x="40" y="360" width="40" height="80" as="geometry"/>
+        </mxCell>
+
+        <!-- Use cases (ovals) -->
+        <mxCell id="uc_register" value="Регистрация пользователя" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000" vertex="1" parent="1">
+          <mxGeometry x="160" y="40" width="220" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="uc_view_search" value="Просмотр и поиск книг" style="ellipse;whiteSpace=wrap;html=1" vertex="1" parent="1">
+          <mxGeometry x="160" y="110" width="220" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="uc_reserve" value="Бронирование книги" style="ellipse;whiteSpace=wrap;html=1" vertex="1" parent="1">
+          <mxGeometry x="160" y="180" width="220" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="uc_cancel" value="Отмена бронирования" style="ellipse;whiteSpace=wrap;html=1" vertex="1" parent="1">
+          <mxGeometry x="160" y="250" width="220" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="uc_history" value="Просмотр истории бронирований" style="ellipse;whiteSpace=wrap;html=1" vertex="1" parent="1">
+          <mxGeometry x="160" y="320" width="220" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="uc_manage_books" value="Управление книгами (add/remove)" style="ellipse;whiteSpace=wrap;html=1" vertex="1" parent="1">
+          <mxGeometry x="420" y="80" width="240" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell
